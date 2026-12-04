@@ -1,0 +1,49 @@
+
+# Encryption keys and secrets
+*.key
+*.pem
+.env
+.env.*
+
+# Encrypted archives
+*.enc
+
+# Private plaintext directories
+SecureVault/
+RecoveredVault/
+UnlockedVault/
+BinaryRecovered/
+RelativeTest/
+EmptyDirTest/
+EmptyRecovered/
+CompletelyEmpty/
+
+# Temporary test directories
+PermissionTest/
+SymlinkTest/
+SymlinkDirTest/
+SymlinkRootTest/
+SpecialFileTest/
+
+# Earlier test files
+secret.txt
+recovered.txt
+*.pkl
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# IDE configuration
+.vscode/
+.idea/
+
+RecoveredTest/
+SymlinkRootTest
+notes-verification-backup.txt
