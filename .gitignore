@@ -47,3 +47,39 @@ __pycache__/
 RecoveredTest/
 SymlinkRootTest
 notes-verification-backup.txt
+
+# Temporary encrypted archives
+*.tmp
+
+# Temporary plaintext recovery directories
+recovery-*/
+
+# Filesystem safety tests
+BrokenRecoveryTest
+SnapshotTest/
+metadata-test.txt
+replacement-test.txt
+RenameSourceTest/
+RenameDestinationTest/
+VaultLinkTest
+ArchiveLinkTest.enc
+
+# Safe recovery tests
+SafeRecoveryTest*/
+PostPublishRecoveryTest/
+RaceRecoveryTest/
+FailedRecoveryTest/
+FailedSyncRecoveryTest/
+FailedRenameRecoveryTest/
+CleanupFailureTest/
+TamperedRecoveryTest/
+WrongKeyRecoveryTest/
+
+# Final integration tests
+FinalVaultTest/
+FinalRecoveredTest/
+FinalEmptyTest/
+FinalEmptyRecovered/
+Final Unicode Test/
+Final Unicode Recovered/
+FinalTamperedRecovery/

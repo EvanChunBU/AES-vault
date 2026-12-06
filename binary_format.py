@@ -78,7 +78,7 @@ def deserialize_directories(data, buffer, directory_count):
             raise ValueError("duplicate directory path")
         seen.add(directory)
         empty_list.append(directory)
-    
+
     return empty_list, buffer
 
 def serialize_files(files):
@@ -114,7 +114,7 @@ def deserialize_archive(data):
 
     if remaining_bytes < min_directory_bytes + min_file_bytes:
         raise ValueError("invalid record counts")
-    
+
     empty_list, buffer = deserialize_directories(data, buffer, directory_count)
     file_dictionary, buffer = deserialize_files(data, buffer, file_count)
     if buffer != len(data):
